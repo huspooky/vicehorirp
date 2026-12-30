@@ -5,18 +5,15 @@
       "members": [
         {
           "name": "Bácsi",
-          "rank": "Tulajdonos",
-          "avatar": "assets/images/bacsi.png"
+          "rank": "Tulajdonos"
         },
         {
           "name": "Krisi",
-          "rank": "Tulajdonos",
-          "avatar": "assets/images/krisi.png"
+          "rank": "Tulajdonos"
         },
         {
           "name": "Vuk",
-          "rank": "Tulajdonos",
-          "avatar": "assets/images/vuk.png"
+          "rank": "Tulajdonos"
         }
       ]
     },
@@ -25,8 +22,7 @@
       "members": [
         {
           "name": "Spooky",
-          "rank": "Fejlesztő",
-          "avatar": "assets/images/spooky.png"
+          "rank": "Fejlesztő"
         }
       ]
     },
@@ -35,18 +31,9 @@
       "members": [
         {
           "name": "Bence",
-          "rank": "Server Manager",
-          "avatar": "assets/images/bence.png"
+          "rank": "Server Manager"
         }
       ]
-    },
-    {
-      "group": "Adminisztrátorok",
-      "members": []
-    },
-    {
-      "group": "Moderátorok",
-      "members": []
     }
   ]
 }
