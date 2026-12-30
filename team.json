@@ -1,0 +1,52 @@
+{
+  "team": [
+    {
+      "group": "Tulajdonosok",
+      "members": [
+        {
+          "name": "Bácsi",
+          "rank": "Tulajdonos",
+          "avatar": "assets/images/bacsi.png"
+        },
+        {
+          "name": "Krisi",
+          "rank": "Tulajdonos",
+          "avatar": "assets/images/krisi.png"
+        },
+        {
+          "name": "Vuk",
+          "rank": "Tulajdonos",
+          "avatar": "assets/images/vuk.png"
+        }
+      ]
+    },
+    {
+      "group": "Fejlesztők",
+      "members": [
+        {
+          "name": "Spooky",
+          "rank": "Fejlesztő",
+          "avatar": "assets/images/spooky.png"
+        }
+      ]
+    },
+    {
+      "group": "Vezetőség",
+      "members": [
+        {
+          "name": "Bence",
+          "rank": "Server Manager",
+          "avatar": "assets/images/bence.png"
+        }
+      ]
+    },
+    {
+      "group": "Adminisztrátorok",
+      "members": []
+    },
+    {
+      "group": "Moderátorok",
+      "members": []
+    }
+  ]
+}

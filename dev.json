@@ -1,0 +1,26 @@
+{
+  "latest": "1.1.0",
+  "download": "https://github.com/huspooky/vicehorirp/releases/download/v1.1.0/ViceHoriRP.exe",
+  "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026.12.30",
+      "features": [
+        "Csapatunk fül",
+        "Változásnapló",
+        "Beállítások"
+      ],
+      "updates": [
+        "Új menü oldalt"
+      ],
+      "fixes": []
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026.12.30",
+      "features": [
+        "Szerverstátusz, hírek, csatlakozás gomb"
+      ]
+    }
+  ]
+}
