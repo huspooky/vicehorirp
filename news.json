@@ -1,1 +1,17 @@
-
+{
+  "news": [
+    {
+      "title": "Megnyitottunk!",
+      "category": "Szerver",
+      "date": "2026.12.30",
+      "text": "Elindult a ViceHori RP. Gyertek fel, csináljatok karaktert és nézzetek körbe a városban.",
+      "link": "https://cfx.re/join/3yy355r"
+    },
+    {
+      "title": "Frakció jelentkezés",
+      "category": "Infó",
+      "date": "2026.12.29",
+      "text": "Lehet jelentkezni rendőrnek és mentősnek.\nA részleteket Discordon találjátok."
+    }
+  ]
+}
