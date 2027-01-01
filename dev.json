@@ -1,26 +1,24 @@
 {
-  "latest": "1.1.0",
-  "download": "https://github.com/huspooky/vicehorirp/releases/download/v1.1.0/ViceHoriRP.exe",
+  "latest": "1.0.0",
+  "download": "https://github.com/huspooky/vicehorirp/releases/download/v1.0.0/ViceHorizonSetup-v1.0.0.exe",
   "changelog": [
     {
-      "version": "1.1.0",
-      "date": "2026.12.30",
-      "features": [
-        "Csapatunk fül",
-        "Változásnapló",
-        "Beállítások"
-      ],
-      "updates": [
-        "Új menü oldalt"
-      ],
-      "fixes": []
-    },
-    {
       "version": "1.0.0",
-      "date": "2026.12.30",
+      "date": "2027.01.01",
       "features": [
-        "Szerverstátusz, hírek, csatlakozás gomb"
-      ]
+        "A Vice Horizon Launcher első hivatalos kiadása",
+        "Szerverstátusz és csatlakozás",
+        "Hírek és változásnapló",
+        "Csapatunk és eseménynaptár",
+        "Személyre szabható beállítások",
+        "Automatikus frissítési rendszer",
+        "Discord Rich Presence",
+        "Rendszertálca-integráció",
+        "FiveM gyorsítótár-kezelő",
+        "Windows telepítő"
+      ],
+      "updates": [],
+      "fixes": []
     }
   ]
 }
